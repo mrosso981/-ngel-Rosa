@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos básicos para SEO y configuración -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ángel Rosa - Salón de belleza profesional con servicios de alta calidad">
+    <title>Ángel Rosa - Salón de Belleza</title>
+    
+    <!-- Enlace a Google Fonts para tipografía Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación principal -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Ángel Rosa</h2>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#presentacion">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sección de presentación -->
+    <section id="presentacion" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Ángel Rosa</h1>
+                    <h2>Estilista Profesional</h2>
+                    <p>Con 2 años de experiencia en el mundo de la belleza, nos especializamos en crear looks únicos y personalizados que realzan tu belleza natural. nuestra pasión es hacerte sentir radiante y confiada.</p>
+                    <div class="hero-buttons">
+                        <a href="#servicios" class="btn btn-primary">Ver Servicios</a>
+                        <a href="#contacto" class="btn btn-secondary">Contactar</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <!-- Imagen de perfil profesional generada por IA -->
+                    <img src="https://res.cloudinary.com/dpqqd9ckm/image/upload/v1761613717/IMG-20251027-WA0092_ifrbf1.jpg" alt="Ángel Rosa - Estilista Profesional">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <p>Descubre nuestra amplia gama de servicios de belleza</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Tarjeta de servicio 1: Corte y Peinado -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://res.cloudinary.com/dpqqd9ckm/image/upload/v1761609572/file_000000007c5061f59f4b51566a2f4a95_cv4hh5.png" alt="Corte y Peinado">
+                    </div>
+                    <div class="service-content">
+                        <h3>Corte y Peinado</h3>
+                        <p>Transformamos tu cabello con cortes modernos y peinados elegantes que se adaptan a tu estilo de vida.</p>
+                        <button class="btn btn-outline" onclick="toggleServiceDetails('corte')">Ver más</button>
+                        <div id="corte" class="service-details" style="display: none;">
+                            <ul>
+                                <li>Corte de dama</li>
+                                <li>Corte de caballero</li>
+                                <li>Corte infantil</li>
+                                <li>Peinados para eventos</li>
+                                <li>Peinados de novia</li>
+                                <li>Tratamientos capilares</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de servicio 2: Tratamientos Faciales -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://res.cloudinary.com/dpqqd9ckm/image/upload/v1761609952/file_00000000dc9461f5b07e6ce3654948b7_tlcnj4.png" alt="Tratamientos Faciales">
+                    </div>
+                    <div class="service-content">
+                        <h3>Tratamientos Faciales</h3>
+                        <p>Cuida tu piel con nuestros tratamientos faciales especializados para cada tipo de piel.</p>
+                        <button class="btn btn-outline" onclick="toggleServiceDetails('faciales')">Ver más</button>
+                        <div id="faciales" class="service-details" style="display: none;">
+                            <ul>
+                                <li>Limpieza facial profunda</li>
+                                <li>Hidratación facial</li>
+                                <li>Tratamiento anti-edad</li>
+                                <li>Mascarillas personalizadas</li>
+                                <li>Exfoliación</li>
+                                <li>Tratamiento para acné</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de servicio 3: Manicure y Pedicure -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://res.cloudinary.com/dpqqd9ckm/image/upload/v1761609113/Screenshot_2025_1027_184733_di68nt.jpg" alt="Manicure y Pedicure">
+                    </div>
+                    <div class="service-content">
+                        <h3>Manicure y Pedicure</h3>
+                        <p>Mantén tus manos y pies perfectos con nuestros servicios de manicure y pedicure.</p>
+                        <button class="btn btn-outline" onclick="toggleServiceDetails('manicure')">Ver más</button>
+                        <div id="manicure" class="service-details" style="display: none;">
+                            <ul>
+                                <li>Manicure clásica</li>
+                                <li>Pedicure spa</li>
+                                <li>Esmaltado permanente</li>
+                                <li>Uñas acrílicas</li>
+                                <li>Uñas de gel</li>
+                                <li>Diseños personalizados</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de servicio 4: Maquillaje -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://res.cloudinary.com/dpqqd9ckm/image/upload/v1761610712/file_00000000308861f5b6e06cc8dd4fc019_jtjsc5.png" alt="Maquillaje">
+                    </div>
+                    <div class="service-content">
+                        <h3>Maquillaje</h3>
+                        <p>Resalta tu belleza natural con técnicas de maquillaje profesional para cualquier ocasión.</p>
+                        <button class="btn btn-outline" onclick="toggleServiceDetails('maquillaje')">Ver más</button>
+                        <div id="maquillaje" class="service-details" style="display: none;">
+                            <ul>
+                                <li>Maquillaje de día</li>
+                                <li>Maquillaje de noche</li>
+                                <li>Maquillaje de novia</li>
+                                <li>Maquillaje para eventos</li>
+                                <li>Clases de automaquillaje</li>
+                                <li>Maquillaje social</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contacto</h2>
+                <p>¡Contáctanos para agendar tu cita!</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm" action="https://formspree.io/f/mwpwebjo" method="POST">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+                        
+                        <!-- Campo oculto para Formspree -->
+                        <input type="hidden" name="_subject" value="Nuevo mensaje de contacto - Ángel Rosa">
+                        <input type="hidden" name="_next" value="">
+                        <input type="hidden" name="_captcha" value="false">
+                        
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Síguenos en redes sociales</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/angel.rosa.oficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-link instagram">
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://www.facebook.com/share/17CEHrSFib/" target="_blank" class="social-link facebook">
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://www.tiktok.com/@angelrosaoficial?_t=ZS-90sfDtLcNyT&_r=1" target="_blank" class="social-link tiktok">
+                            <span>TikTok</span>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <h4>Información de contacto</h4>
+                        <p><strong>Teléfono:</strong> +1 (57) 3025984737</p>
+                        <p><strong>Email:</strong> angel.rosa.c@gmail.com</p>
+                        <p><strong>Dirección:</strong> Calle 34 #3-05, Los Patios,Norte De Santander colombia</p>
+                        <p><strong>Horarios:</strong> Lunes a Sábado 9:00 AM - 7:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Ángel Rosa – Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+    
+    <!-- Chatbot de Chatbase -->
+    <script>
+    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="vq_zph_Ol5BdS7WstyLPE";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+</body>
+</html>
